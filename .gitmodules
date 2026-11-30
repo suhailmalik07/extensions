@@ -3242,6 +3242,10 @@
 	path = extensions/mashu-theme
 	url = https://github.com/exdarku/mashu-zed
 
+[submodule "extensions/material-3-theme"]
+	path = extensions/material-3-theme
+	url = https://github.com/suhailmalik07/zed-theme-mui3.git
+
 [submodule "extensions/material-dark"]
 	path = extensions/material-dark
 	url = https://github.com/xerodark/zed-material-theme.git

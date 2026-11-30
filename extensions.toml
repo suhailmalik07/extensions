@@ -3326,6 +3326,10 @@ version = "1.0.1"
 submodule = "extensions/mashu-theme"
 version = "0.0.1"
 
+[material-3-theme]
+submodule = "extensions/material-3-theme"
+version = "0.3.0"
+
 [material-dark]
 submodule = "extensions/material-dark"
 version = "0.0.3"
